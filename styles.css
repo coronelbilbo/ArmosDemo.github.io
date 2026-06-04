@@ -1,0 +1,11 @@
+# Armos Solutions Static Website
+
+Ready-to-publish HTML/CSS landing page plus one conversion-focused service page per service.
+
+## Structure
+- `index.html` main landing page
+- `services/*.html` service pages
+- `styles.css` global styles
+- `script.js` simple form behavior
+
+Open `index.html` locally or deploy to GitHub Pages / Netlify / Vercel as a static site.
